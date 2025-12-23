@@ -88,7 +88,7 @@ Abdulrahman Sultan
 - [Kavishka Sasindu](https://github.com/KavishkaSasindu)
  -[Abhay_Negi]
   -[sunny kumar dangi]
-
+- [Ned Abada](https://github.com/Ned93/first-contributions) 
 - [Cristian Andriel] (https://github.com/CristianAndriel)
 - [Jaivika Agare]
 - Amiel Josh Basug (https://github.com/juswa005)
